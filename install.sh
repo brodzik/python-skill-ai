@@ -1,0 +1,1 @@
+echo "Installed 100%";
